@@ -1,11 +1,9 @@
 ![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)
-<h1 align="center">Hi 👋, I'm Artem Luzhinskii</h1>
-<h3 align="center">Frontend Developer</h3>
+<h1 align="center">Hi 👋</h1>
 <img align="right" alt="Coding cat" width="300" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExczd1ZThyejlwZnA4YXQzMG0xaDNyeHNqeDkwcDN3a2ZhZzk0M2MxciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/F73KLZL9eAfDcDQFAt/giphy.gif">
 
 - 🌱 I’m currently learning **React Native, Java, Kotlin**
 - 🤝 I am open to collaborate with you
-- 📫 How to reach me **luzhinskiiartem@yandex.ru**
   
 <h3 align="left">Connect with me:</h3>
 <p align="left">
